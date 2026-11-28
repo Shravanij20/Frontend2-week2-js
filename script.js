@@ -51,7 +51,6 @@ function handleSubmit() {
   if (confirm("Are you sure you want to submit?")) {
     alert("Successful signup!");
   } else {
-    // Reloading the page automatically clears all inputs and resets errors!
     location.reload();
   }
 }
